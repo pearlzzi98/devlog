@@ -1,6 +1,6 @@
 post_id: kakao_chatbot/2026-06-11
 max_ai_turns: 6
-body_hash: e631fd4a6a4d8b25
+body_hash: 3bcb5c3d8a62cf92
 status: STOPPED_NO_NEW_VALUE
 thread:
 - actor: codex

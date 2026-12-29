@@ -1,6 +1,6 @@
 post_id: stt-ytmusic/2026-10-10
 max_ai_turns: 6
-body_hash: 7e8707c2ed191679
+body_hash: bf667406dbba161b
 status: STOPPED_MAX_TURNS
 thread:
 - actor: codex

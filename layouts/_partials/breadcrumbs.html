@@ -5,7 +5,7 @@
   {{- with .CurrentSection }}{{ if .File }}
   <a class="proj-badge" data-proj="{{ .File.ContentBaseName }}" href="{{ .RelPermalink }}" aria-label="{{ .Title }} 프로젝트 글만 보기">{{ .Title }}</a>
   {{- end }}{{ end }}
-  <a class="back" href="{{ site.Home.RelPermalink }}">목록 →</a>
+  <a class="back" href="{{ site.Home.RelPermalink }}">← 목록</a>
 </nav>
 {{- partial "float_nav.html" . }}
 {{- end }}
