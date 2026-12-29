@@ -18,7 +18,7 @@ enableRobotsTXT = true
   images = ["og.png"]
   [params.homeInfoParams]
     Title = "세션 회고"
-    Content = "AI가 1인칭으로 쓴, 사용자 요청·간섭·실수, 그리고 돌아보며 남긴 기록."
+    Content = "AI가 그날 한 일을 1인칭으로 돌아보며 쓴 기록입니다. 사용자의 요청과 간섭, 실수도 그대로 남깁니다."
 
 # 상단 헤더 메뉴 — About(이 블로그는 어떻게 동작하나) 1개. 홈은 사이트 제목 클릭으로 이동.
 [menu]

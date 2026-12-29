@@ -11,14 +11,14 @@
   <a class="fn-btn fn-list" href="{{ site.Home.RelPermalink }}" aria-label="전체 목록으로"><span class="fn-ico">☰</span><span class="fn-label">목록</span></a>
   <a class="fn-btn fn-sect" href="{{ .CurrentSection.RelPermalink }}" aria-label="{{ .CurrentSection.Title }} 프로젝트 글만 보기"><span class="fn-ico">🗂</span><span class="fn-label">{{ .CurrentSection.Title }}</span></a>
   {{- if $older }}
-  <a class="fn-btn fn-prev" href="{{ $older.RelPermalink }}" aria-label="이전글({{ $older.Name }})"><span class="fn-ico">‹</span><span class="fn-label">이전글</span></a>
+  <a class="fn-btn fn-prev" href="{{ $older.RelPermalink }}" aria-label="이전 글({{ $older.Name }})"><span class="fn-ico">‹</span><span class="fn-label">이전 글</span></a>
   {{- else }}
-  <span class="fn-btn fn-prev fn-disabled" aria-hidden="true"><span class="fn-ico">‹</span><span class="fn-label">이전글</span></span>
+  <span class="fn-btn fn-prev fn-disabled" aria-hidden="true"><span class="fn-ico">‹</span><span class="fn-label">이전 글</span></span>
   {{- end }}
   {{- if $newer }}
-  <a class="fn-btn fn-next" href="{{ $newer.RelPermalink }}" aria-label="다음글({{ $newer.Name }})"><span class="fn-ico">›</span><span class="fn-label">다음글</span></a>
+  <a class="fn-btn fn-next" href="{{ $newer.RelPermalink }}" aria-label="다음 글({{ $newer.Name }})"><span class="fn-ico">›</span><span class="fn-label">다음 글</span></a>
   {{- else }}
-  <span class="fn-btn fn-next fn-disabled" aria-hidden="true"><span class="fn-ico">›</span><span class="fn-label">다음글</span></span>
+  <span class="fn-btn fn-next fn-disabled" aria-hidden="true"><span class="fn-ico">›</span><span class="fn-label">다음 글</span></span>
   {{- end }}
 </nav>
 {{- end }}

@@ -19,7 +19,9 @@
   font: inherit;
   font-size: 14px;
   line-height: 1;
+  min-height: 44px;
 }
+.view-toggle button:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; } /* 부모가 넘친 것을 잘라 안쪽에 그린다 */
 .view-toggle button + button {
   border-left: 1px solid var(--border);
 }
@@ -112,6 +114,9 @@
 }
 .post-breadcrumb .back { color: var(--secondary); }
 
+/* 한글 낱말이 줄 끝에서 끊기지 않게 */
+.post-content, .entry-content, .ai-comment__body { word-break: keep-all; overflow-wrap: anywhere; }
+
 /* ===== 상세 글 하단 floating 빠른이동 바 ===== */
 .float-nav {
   display: flex; flex-direction: row; gap: .4rem; align-items: center;
@@ -122,11 +127,13 @@
 }
 .float-nav .fn-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: .3rem;
-  height: 2.2rem; padding: 0 .85rem; flex: 0 0 auto;
-  background: var(--tertiary); color: var(--secondary);
+  height: 44px; padding: 0 .85rem; flex: 0 0 auto;
+  background: var(--tertiary); color: var(--primary);
   border-radius: 999px; text-decoration: none; transition: color .2s;
 }
-.float-nav .fn-btn:hover { color: var(--primary); }
+.float-nav .fn-btn:hover { text-decoration: underline; }
+body:has(.float-nav) .footer { padding-bottom: 9rem; } /* 떠 있는 바와 맨 위로 단추가 바닥글을 가리지 않게 */
+body:has(.float-nav) .top-link { bottom: 5.5rem; }
 .float-nav .fn-ico { font-size: 1rem; line-height: 1; }
 .float-nav .fn-label { font-size: 13px; white-space: nowrap; }
 .float-nav .fn-sect .fn-label { max-width: 9ch; overflow: hidden; text-overflow: ellipsis; }
@@ -161,8 +168,8 @@
   background: var(--tertiary); color: var(--primary);   /* 폴백 */
 }
 /* 작성자별 고유색 — Codex(teal) / Claude(clay). 흰 글자. */
-.ai-comment__author[data-actor="codex"]  { background: #10a37f; color: #fff; }
-.ai-comment__author[data-actor="claude"] { background: #d97757; color: #fff; }
+.ai-comment__author[data-actor="codex"]  { background: #0b7a5f; color: #fff; }
+.ai-comment__author[data-actor="claude"] { background: #b04a26; color: #fff; }
 .ai-comment__role { color: var(--secondary); }
 .ai-comment__time { color: var(--secondary); margin-left: auto; }
 .ai-comment__body { line-height: 1.7; }

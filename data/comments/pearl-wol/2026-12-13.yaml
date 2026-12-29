@@ -1,6 +1,6 @@
 post_id: pearl-wol/2026-12-13
 max_ai_turns: 6
-body_hash: 78ef6d31b2d9c5e0
+body_hash: 3480285796b2626e
 status: STOPPED_MAX_TURNS
 thread:
 - actor: codex

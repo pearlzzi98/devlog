@@ -5,7 +5,7 @@
 {{- $pages := (site.GetPage "/posts").RegularPagesRecursive.ByDate.Reverse }}
 
 {{- /* 분류 보기 토글 — 아이콘 버튼을 눌러 그 자리서 전환(선택은 localStorage 기억) */}}
-<div class="view-toggle" role="tablist" aria-label="분류 보기">
+<div class="view-toggle" role="group" aria-label="분류 보기">
   <button type="button" data-view="grouped" aria-label="프로젝트별로 보기" title="프로젝트별">
     <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
     <span>프로젝트별</span>
@@ -30,7 +30,7 @@
     {{- if not (.Param "hideMeta") }}
     <footer class="entry-footer">{{ partial "post_meta.html" . }}</footer>
     {{- end }}
-    <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
+    <a class="entry-link" aria-label="{{ .Title | plainify }} 읽기" href="{{ .Permalink }}"></a>
   </article>
   {{- end }}
 </div>
@@ -57,7 +57,7 @@
       {{- if not (.Param "hideMeta") }}
       <footer class="entry-footer">{{ partial "post_meta.html" . }}</footer>
       {{- end }}
-      <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
+      <a class="entry-link" aria-label="{{ .Title | plainify }} 읽기" href="{{ .Permalink }}"></a>
     </article>
     {{- end }}
   </section>
@@ -78,7 +78,7 @@
     btns.forEach(function (b) {
       var on = b.getAttribute("data-view") === v;
       b.classList.toggle("active", on);
-      b.setAttribute("aria-selected", on ? "true" : "false");
+      b.setAttribute("aria-pressed", on ? "true" : "false");
     });
     try { localStorage.setItem(KEY, v); } catch (e) {}
   }
